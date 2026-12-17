@@ -1,3 +1,6 @@
+> **本中文分支已归档，后续汉化由 [LGC 汉化中心](https://github.com/LgcChina/LGC_LocalizationHub#readme) 维护。**
+> 新中心仅提供中文界面。旧中文整包包含着色器本体，请先备份工程，在副本中验证迁移到 [Mochie 官方原版](https://github.com/MochiesCode/Mochies-Unity-Shaders) 后的材质引用及渲染效果，再启用新补丁。下方内容与旧发行版本保留供查阅。
+
 # Mochies-Unity-Shaders
 
 [PATREON](https://www.patreon.com/mochieshaders) || 
